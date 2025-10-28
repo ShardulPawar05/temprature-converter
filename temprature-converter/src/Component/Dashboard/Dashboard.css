@@ -1,0 +1,63 @@
+.outerdiv{
+    /* width: 50%; */
+    /* margin: auto; */
+    height: 100vh;
+    display: flex;
+    /* background-color: red; */
+    justify-content: center;
+    align-items: center;
+}
+.mainbox{
+    width: 50%;
+    border: 3px solid teal;
+    border-radius: 10px;
+    /* background-color: teal; */
+}
+.innerbox{
+    display: flex;
+
+
+}
+.rightSection{
+    width: 50%;
+    color: teal;
+    font-weight: bold   ;
+    padding: 20px;
+    line-height: 40px;
+}
+.rightSectionHeading{
+    font-size: 24px;
+    /* padding: 20px; */
+}
+input{
+    width:80%;
+    padding:5px
+}
+.inputList{
+    width: 15%;
+    padding: 5px;
+}
+.selctlist{
+    width: 100%;
+    padding: 5px   ;
+}
+.leftSection{
+    width: 50%;
+    background-color: teal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+button{
+    border-radius: 20px;
+    background-color: teal;
+    border: none;
+    color: white;
+    padding: 13px 10px;
+    /* display: block; */
+   /* margin: auto; */
+   margin: 20px 30px 20px 100px;
+}
